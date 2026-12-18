@@ -6,6 +6,10 @@
 
 [在线体验人生导行](https://growaios.com/?utm_source=github&utm_medium=referral&utm_campaign=lifeos_starter) · [访问云朵个人官网](https://www.aibizexpert.com/?utm_source=github&utm_medium=referral&utm_campaign=lifeos_starter) · [关注云朵的 X：@ctomservice](https://x.com/ctomservice)
 
+**For English readers:** [Try the free 7-day Starter](#english) · [Buy the full English edition on itch.io (from US$8.88, one-time)](https://yunduo-radar.itch.io/yunduo-life-os-global)
+
+**What’s in each edition?** The free Starter asks five questions and helps you design one low-cost, seven-day career or business experiment. The paid Global Edition is a downloadable AI workflow for people who want to compare options in more depth: it includes six interview rounds, five tailored follow-up questions, a 13-section report, a 90-day action plan, and a three-year roadmap. Use it in a compatible AI tool; it is not a standalone app or a live coaching service.
+
 ## 现在就试
 
 1. 打开 [SKILL.md](SKILL.md)，复制正文到你常用的 AI 聊天工具，或按工具说明导入 Skill。
